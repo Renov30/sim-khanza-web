@@ -98,7 +98,7 @@ export default function HalamanTindakanRawatJalan() {
   const { isAuthenticated } = useAuth();
   const hariIni = registrationDate();
   const [mode, setMode] = useState<ModeTindakan>("dokter");
-  const [tabAktif, setTabAktif] = useState<TabRawatJalan>("pemeriksaan");
+  const [tabAktif, setTabAktif] = useState<TabRawatJalan>("dokter");
   const [tanggal, setTanggal] = useState(hariIni);
   const [jam, setJam] = useState(jamJayapura);
   const [waktuOtomatis, setWaktuOtomatis] = useState(true);
